@@ -14,13 +14,13 @@ GitHub displays `.html` files as source code. Read the walkthroughs here as rend
 - [DraftBox AI](writeups/2026/nov4ctf/draftbox-ai/README.md)
 - [Nonce Leakage](writeups/2026/nov4ctf/nonce-leakage/README.md)
 
-### BSidesNYC CTF
+### [BSidesNYC CTF](writeups/2026/bsidesnyc-ctf/README.md)
 
 - [Bots](writeups/2026/bsidesnyc-ctf/bots/README.md)
 - [Classified](writeups/2026/bsidesnyc-ctf/classified/README.md)
 - [Compromised Source](writeups/2026/bsidesnyc-ctf/compromised-source/README.md)
 
-### JerseyCTF VI
+### [JerseyCTF VI](writeups/2026/jerseyCTF-vi/README.md)
 
 - [Fix Your Ship](writeups/2026/jerseyCTF-vi/fix-your-ship/README.md)
 - [qaStaH nuq](writeups/2026/jerseyCTF-vi/qastah-nuq/README.md)
