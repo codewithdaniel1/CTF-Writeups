@@ -1,12 +1,18 @@
 # CTF Writeups
 
-Challenge writeups, original files, and recovered artifacts from competitions I solved with NYUSEC.
+Challenge writeups, original files, and recovered artifacts from CTF competitions.
 
-The `writeups/2026/` tree matches the folder structure on [my website](https://codewithdaniel1.github.io/ctf.html). Each challenge folder contains a GitHub-readable `README.md`, the styled HTML writeup, and its available assets.
+The `writeups/2026/` tree matches the folder structure on [my website](https://codewithdaniel1.github.io/competition.html). Each challenge folder contains a GitHub-readable `README.md`, the styled HTML writeup, and its available assets.
 
 GitHub displays `.html` files as source code. Read the walkthroughs here as rendered Markdown; links to CipherWiki pages open the interactive archive on my website.
 
 ## 2026
+
+### [Nov4CTF](writeups/2026/nov4ctf/README.md)
+
+- [Beyond the Surface](writeups/2026/nov4ctf/beyond-the-surface/README.md)
+- [DraftBox AI](writeups/2026/nov4ctf/draftbox-ai/README.md)
+- [Nonce Leakage](writeups/2026/nov4ctf/nonce-leakage/README.md)
 
 ### BSidesNYC CTF
 
